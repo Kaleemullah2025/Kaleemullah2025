@@ -8,9 +8,8 @@
 
 - 🔭 I'm currently working on: **Penetration Testing labs** & **CTF challenges**
 - 🌱 I'm currently learning: **Network Security**, **Web App Pentesting**, & **Reverse Engineering**
-- 🎯 2026 Goals: **CompTIA Security+** & **Certified Ethical Hacker (CEH)**
 - 👯 I'm looking to collaborate on: **Open-source security tools** & **Vulnerability research**
-- 💬 Ask me about: **Kali Linux**, **Nmap**, **Burp Suite**, **Metasploit**
+- 💬 Ask me about: **Kali Linux**, **Nmap**, **Burp Suite**
 - 📫 How to reach me: **kaleemkhani0543@gmail.com**
 - ⚡ Fun fact: **I break things to fix them!** (Legally, of course 😉)
 
@@ -22,13 +21,8 @@
 
 🔹 Kali Linux         🔹 Wireshark
 🔹 Nmap               🔹 Burp Suite
-🔹 Metasploit         🔹 John the Ripper
-🔹 Hydra              🔹 OWASP ZAP
-🔹 SQLmap             🔹 Nessus
 
 ```
-
----
 
 ## 📚 Currently Studying
 
